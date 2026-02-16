@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.env
+.env.*
+!.env.example
+!**/.env.example
+dist
+coverage
+apps/api/data
+apps/web/dist
+.DS_Store
